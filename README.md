@@ -2,7 +2,7 @@
 
 I built Heat Check, a workout tracker for iPhone that plays like a game. You log your sets, earn XP and level up. Train on schedule and your fighter catches fire; skip your planned days and he freezes.
 
-**[Download on the App Store](https://apps.apple.com/us/app/heat-check-gym-workout-log/id6851287806)** (free, 100+ downloads, no account, no ads)
+**[Download on the App Store](https://apps.apple.com/us/app/heat-check-gym-workout-log/id6851287806)** (free, 200+ downloads, no account, no ads)
 
 [![Heat Check: a gym workout tracker that plays like a game](images/cover.png)](https://apps.apple.com/us/app/heat-check-gym-workout-log/id6851287806)
 
